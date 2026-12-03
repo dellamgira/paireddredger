@@ -33,16 +33,40 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
 extern "C" int quiet_meadow();
-extern "C" void brisk_thicket();
-extern "C" void prime_lantern();
+extern "C" void prime_hollow();
+extern "C" void mellow_compass();
+extern "C" void frost_compass();
+extern "C" void lunar_orbit();
 
 int main() {
     sum_range();
     binomial_small();
     integer_sqrt();
     fibonacci_sum();
-    brisk_thicket();
-    prime_lantern();
+    alternate_sum();
+    reverse_digits();
+    prime_hollow();
+    mellow_compass();
+    frost_compass();
+    lunar_orbit();
     return quiet_meadow();
 }
